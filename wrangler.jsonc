@@ -1,0 +1,6 @@
+{
+  // Cloudflare serves this folder as plain files: no code runs there.
+  "name": "dento",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./" },
+}
