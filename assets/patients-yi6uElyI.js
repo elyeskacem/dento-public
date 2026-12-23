@@ -1,1 +1,0 @@
-import{A as e,I as t,L as n,O as r,V as i,j as a,k as o}from"./http-CPT6YYgu.js";var s=[`female`,`male`,`other`,`unknown`],c=n().trim().min(1).max(100),l=t({firstName:c,lastName:c,birthDate:r(),sex:e(s),chartNumber:n().trim().max(50).optional()}),u=l.extend({id:i(),createdAt:o(),updatedAt:o()}),d=t({items:a(u)});export{u as i,l as n,d as r,s as t};

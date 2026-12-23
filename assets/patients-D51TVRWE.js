@@ -1,1 +1,0 @@
-import{B as e,F as t,G as n,M as r,N as i,P as a,V as o}from"./http-N4aVnMB-.js";var s=[`female`,`male`,`other`,`unknown`],c=o().trim().min(1).max(100),l=e({firstName:c,lastName:c,birthDate:r(),sex:a(s),chartNumber:o().trim().max(50).optional()}),u=l.extend({id:n(),createdAt:i(),updatedAt:i()}),d=e({items:t(u)});export{u as i,l as n,d as r,s as t};

@@ -1,1 +1,0 @@
-import{J as e,X as t,Y as n,nt as r,ot as i,q as a,tt as o}from"./http-By_d4PFj.js";var s=[`female`,`male`,`other`,`unknown`],c=r().trim().min(1).max(100),l=o({firstName:c,lastName:c,birthDate:a(),sex:n(s),chartNumber:r().trim().max(50).optional()}),u=l.extend({id:i(),createdAt:e(),updatedAt:e()}),d=o({items:t(u)});export{u as i,l as n,d as r,s as t};
