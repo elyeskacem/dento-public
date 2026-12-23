@@ -1,1 +1,0 @@
-import{r as e,t}from"./synthetic-Plk5OUph.js";function n(){let n=t({size:[200,200,100],spacingMm:.4,seed:36});return e(n,{seed:`dento-demo`,patientName:`PATIENT^SAMPLE`,patientBirthDate:`19800101`}).map(e=>new File([e.bytes],e.name))}export{n as createSampleScan};
