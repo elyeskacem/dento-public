@@ -1,0 +1,1 @@
+import{c as e,v as t}from"./rigid-transform-Be8xtjP2.js";import{n}from"./synthetic-Plk5OUph.js";import{c as r,n as i}from"./mesh-B8Rdg-i4.js";function a(){let a={...e(t(.5,-.3,1.1)),move:t(35,-60,120)},o=r(i(n(),a),`Dento sample jaw`);return new File([o],`sample-jaw.stl`)}export{a as createSampleSurface};
