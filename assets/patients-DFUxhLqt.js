@@ -1,0 +1,1 @@
+import{J as e,K as t,Y as n,at as r,et as i,q as a,tt as o}from"./http-B9DrnDXe.js";var s=[`female`,`male`,`other`,`unknown`],c=o().trim().min(1).max(100),l=i({firstName:c,lastName:c,birthDate:t(),sex:e(s),chartNumber:o().trim().max(50).optional()}),u=l.extend({id:r(),createdAt:a(),updatedAt:a()}),d=i({items:n(u)});export{u as i,l as n,d as r,s as t};
